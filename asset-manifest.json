@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/YoungDevInterns_Front-End-Developer_Expert_Task1/static/css/main.a2190607.css",
+    "main.js": "/YoungDevInterns_Front-End-Developer_Expert_Task1/static/js/main.bcfbd0d7.js",
+    "index.html": "/YoungDevInterns_Front-End-Developer_Expert_Task1/index.html",
+    "main.a2190607.css.map": "/YoungDevInterns_Front-End-Developer_Expert_Task1/static/css/main.a2190607.css.map",
+    "main.bcfbd0d7.js.map": "/YoungDevInterns_Front-End-Developer_Expert_Task1/static/js/main.bcfbd0d7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a2190607.css",
+    "static/js/main.bcfbd0d7.js"
+  ]
+}
